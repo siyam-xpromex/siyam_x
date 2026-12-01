@@ -10,7 +10,7 @@ function sanitize(value) {
   }
   raw = String(raw ?? "Unknown error");
   return raw
-    .replace(/(cookie|token|password|secret|appstate|authorization|access_token|session_key)\s*[:=]\s*[^\s,;]+/gi, "$1=[REDACTED]")
+    .replace(/(["']?(?:cookie|token|password|secret|appstate|authorization|access_token|session_key|c_user|xs|datr|fr|sb|wd|dpr|spin|presence)["']?\s*[:=]\s*)(["']?)([^"'s,;\]}]+)(["']?)/gi, "$1[REDACTED]")
     .replace(/EA[A-Za-z0-9]{20,}/g, "[REDACTED]")
     .slice(0, 8000);
 }
