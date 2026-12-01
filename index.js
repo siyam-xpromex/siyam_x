@@ -42,7 +42,7 @@ function scheduleRestart() {
 function startProject() {
   if (shuttingDown || child) return;
 
-  supervisorState = "running";
+  supervisorState = "starting";
   log.info("PROCESS", "Starting child application.");
 
   const startedAt = Date.now();
@@ -54,6 +54,9 @@ function startProject() {
   });
 
   const currentChild = child;
+  currentChild.once("spawn", () => {
+    if (child === currentChild && !shuttingDown) supervisorState = "running";
+  });
   const resetTimer = setTimeout(() => {
     if (child === currentChild && !shuttingDown) {
       restartCount = 0;
@@ -63,6 +66,7 @@ function startProject() {
   resetTimer.unref();
 
   currentChild.on("error", (error) => {
+    if (child === currentChild) supervisorState = "degraded";
     log.error("PROCESS", "Child spawn error: " + error.message);
   });
 
@@ -86,7 +90,7 @@ app.get("/", (req, res) => {
 });
 
 app.get("/health", (req, res) => {
-  const healthy = Boolean(child) && supervisorState === "running";
+  const healthy = Boolean(child) && child.pid !== undefined && supervisorState === "running";
   res.status(healthy ? 200 : 503).json({
     status: healthy ? "OK" : "DEGRADED",
     uptimeSeconds: Math.floor(process.uptime()),
