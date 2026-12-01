@@ -39,41 +39,34 @@ module.exports = async (api) => {
 	const { utils, utils: { drive } } = global;
 	const { config } = global.GoatBot;
 	const { expireVerifyCode } = config.dashBoard;
-	const { gmailAccount, gRecaptcha } = config.credentials;
+	const credentials = config.credentials || {};
+	const gmailAccount = credentials.gmailAccount || {};
+	const gRecaptcha = credentials.gRecaptcha || {};
 
 	const getText = global.utils.getText;
+	const { email, clientId, clientSecret, refreshToken } = gmailAccount;
 
-	const {
-		email,
-		clientId,
-		clientSecret,
-		refreshToken
-	} = gmailAccount;
+	// Email is optional. Keep the dashboard available when SMTP is not configured.
+	let transporter = null;
+	if (email && clientId && clientSecret && refreshToken) {
+		const OAuth2 = google.auth.OAuth2;
+		const oauthClient = new OAuth2(clientId, clientSecret);
+		oauthClient.setCredentials({ refresh_token: refreshToken });
 
-	const OAuth2 = google.auth.OAuth2;
-	const OAuth2_client = new OAuth2(clientId, clientSecret);
-	OAuth2_client.setCredentials({ refresh_token: refreshToken });
-
-	let accessToken;
-	try {
-		accessToken = await OAuth2_client.getAccessToken();
-	}
-	catch (err) {
-		throw new Error(getText("Goat", "googleApiRefreshTokenExpired"));
-	}
-
-	const transporter = nodemailer.createTransport({
-		host: "smtp.gmail.com",
-		service: "Gmail",
-		auth: {
-			type: "OAuth2",
-			user: email,
-			clientId,
-			clientSecret,
-			refreshToken,
-			accessToken
+		let accessToken;
+		try {
+			accessToken = await oauthClient.getAccessToken();
 		}
-	});
+		catch (err) {
+			throw new Error(getText("Goat", "googleApiRefreshTokenExpired"));
+		}
+
+		transporter = nodemailer.createTransport({
+			host: "smtp.gmail.com",
+			service: "Gmail",
+			auth: { type: "OAuth2", user: email, clientId, clientSecret, refreshToken, accessToken }
+		});
+	}
 
 	const {
 		threadModel,
