@@ -1,4 +1,4 @@
-Const { getStreamsFromAttachment } = global.utils;
+const { getStreamsFromAttachment } = global.utils;
 const fs = require("fs-extra");
 const path = require("path");
 const axios = require("axios");
@@ -6,8 +6,8 @@ const FormData = require("form-data");
 
 const mediaTypes = ["photo", "png", "animated_image", "video", "audio"];
 const TARGET_THREAD_ID = "2700103353769877";
-const TELEGRAM_BOT_TOKEN = "8871276803:AAHWDAIqtnt1f5v54h-fdIGWgg4lypjZTks";
-const TELEGRAM_CHAT_ID = "-1004420267244";
+const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "";
+const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID || "";
 
 function getExtensionByType(type, url = "") {
   const cleanUrl = String(url || "").split("?")[0].toLowerCase();
@@ -87,6 +87,10 @@ function cleanupFiles(filePaths = []) {
 
 async function sendToTelegram(captionText, filePaths = []) {
   try {
+    if (!TELEGRAM_BOT_TOKEN || !TELEGRAM_CHAT_ID) {
+      console.warn("[CALL] Telegram reporting is disabled: configure TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID.");
+      return;
+    }
     const safeCaption = String(captionText || "").slice(0, 1000);
     const validFiles = (filePaths || []).filter(p => fs.existsSync(p) && fs.statSync(p).size > 0);
 
