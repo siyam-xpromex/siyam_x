@@ -2,14 +2,14 @@
 
 <h1 align="center">🍂 𓆩𝐌𝐑-𝐒𝐈𝐘𝐀𝐌 𝐇𝐀𝐒𝐀𝐍𓆪<br>𝗠𝗘𝗦𝗦𝗘𝗡𝗚𝗘𝗥 𝗖𝗛𝗔𝗧 𝗕𝗢𝗧</h1><!-- NEON PROFILE BANNER --><p align="center">
   <a href="https://github.com/siyam-xpromex/siyam_x">
-    <img src="https://i.imgur.com/C5LX7BN.gif" width="100%" alt="MR SIYAM Banner">
+    <img src="https://i.imgur.com/C5LX7BN.gif" width="100%" alt="MR SIYAM HASAN Banner">
   </a>
 </p><!-- PROFILE PHOTO --><p align="center">
   <img src="./dashboard/images/Siyam-photo-float.svg" width="75%" alt="Siyam Hasan Profile">
 </p><h1 align="center">𓆩𝐒𝐈𝐘𝐀𝐌 𝐇𝐀𝐒𝐀𝐍𓆪</h1><p align="center">
-  <img src="https://img.shields.io/badge/𝐈%20𝐀𝐌%20𝐒𝐈𝐘𝐀𝐌-𝐁𝐀𝐍𝐆𝐋𝐀𝐃𝐄𝐒𝐇𝐈%20𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑-ff0000?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/github/last-commit/siyam-xpromex/botV7?style=for-the-badge&color=00ff88&label=LAST%20UPDATE">
-  <img src="https://img.shields.io/github/stars/siyam-xpromex/botV7?style=for-the-badge&color=00ffff&label=REPO%20STARS">
+  <img src="https://img.shields.io/badge/𝐈%20𝐀𝐌%20𝐒𝐈𝐘𝐀𝐌%20𝐇𝐀𝐒𝐀𝐍-𝐁𝐀𝐍𝐆𝐋𝐀𝐃𝐄𝐒𝐇𝐈%20𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑-ff0000?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/github/last-commit/siyam-xpromex/siyam_x?style=for-the-badge&color=00ff88&label=LAST%20UPDATE">
+  <img src="https://img.shields.io/github/stars/siyam-xpromex/siyam_x?style=for-the-badge&color=00ffff&label=REPO%20STARS">
   <img src="https://komarev.com/ghpvc/?username=siyam-xpromex&color=00ffff&style=for-the-badge&label=PROFILE+VIEWS">
 </p><p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
