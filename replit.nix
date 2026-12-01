@@ -2,7 +2,7 @@
   deps = [
     pkgs.postgresql
     pkgs.unzip
-    pkgs.nodejs_20
+    pkgs.nodejs_24
     pkgs.nodePackages.typescript-language-server
     pkgs.libuuid
     pkgs.replitPackages.jest
