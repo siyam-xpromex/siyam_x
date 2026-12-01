@@ -1,7 +1,7 @@
 name: Refresh dependency lockfile
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: lockfile-v2-${{ github.ref }}
   cancel-in-progress: true
 
 on:
