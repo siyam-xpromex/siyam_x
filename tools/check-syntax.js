@@ -34,10 +34,10 @@ for (const file of files) {
   });
   if (result.status !== 0) {
     failed++;
-    process.stderr.write(\`\n[SYNTAX ERROR] \${path.relative(root, file)}\n\`);
-    process.stderr.write(result.stderr || result.error?.message || "Unknown syntax error\n");
+    process.stderr.write("\n[SYNTAX ERROR] " + path.relative(root, file) + "\n");
+    process.stderr.write(result.stderr || (result.error && result.error.message) || "Unknown syntax error\n");
   }
 }
 
-console.log(\`Checked \${files.length} JavaScript files; \${failed} failed.\`);
+console.log("Checked " + files.length + " JavaScript files; " + failed + " failed.");
 if (failed) process.exitCode = 1;
