@@ -1,0 +1,24 @@
+name: Project validation
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate JavaScript syntax
+        run: node tools/check-syntax.js
+      - name: Validate JSON configuration
+        run: |
+          node -e "for (const f of ['package.json','config.json','configCommands.json','fb_dtsg_data.json']) JSON.parse(require('fs').readFileSync(f,'utf8')); console.log('JSON configuration valid')"
