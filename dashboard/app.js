@@ -223,7 +223,7 @@ module.exports = async (api) => {
 		try {
 			let fcaVersion;
 			try {
-				fcaVersion = require("fb-chat-api/package.json").version;
+				fcaVersion = require("ws3-fca/package.json").version;
 			}
 			catch (e) {
 				fcaVersion = "unknown";
