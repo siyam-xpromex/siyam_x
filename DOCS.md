@@ -151,7 +151,7 @@ Start Creating a New Command
 © SIYAM HASAN BOT
 
 Project Owner & Maintainer: SIYAM
-GitHub: https://github.com/siyam-sys
+GitHub: https://github.com/siyam-xpromex
 Repository: https://github.com/siyam-xpromex/siyam_x
 
 Original Author: NTKhang
