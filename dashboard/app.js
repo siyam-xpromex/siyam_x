@@ -357,7 +357,7 @@ function randomNumberApikey(maxLength) {
 }
 
 function validateEmail(email) {
-	const re = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/;
+	const re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 	return re.test(email);
 }
 
