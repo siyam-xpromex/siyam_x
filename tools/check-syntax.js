@@ -13,8 +13,6 @@ function collect(directory) {
     if (entry.isSymbolicLink()) continue;
     if (entry.isDirectory()) {
       if (ignored.has(entry.name)) continue;
-      const relative = path.relative(root, path.join(directory, entry.name)).split(path.sep).join("/");
-      if (relative === "scripts/cmds" || relative === "scripts/events") continue;
       collect(path.join(directory, entry.name));
       continue;
     }
