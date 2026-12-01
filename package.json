@@ -10,7 +10,8 @@
   "scripts": {
     "start": "node index.js",
     "dev": "node index.js",
-    "prod": "node index.js"
+    "prod": "node index.js",
+    "check:syntax": "node --check index.js && node --check Goat.js && node --check utils.js && node --check logger/log.js && node --check logger/diagnostics.js && node --check bot/login/custom_login.js"
   },
   "dependencies": {
     "@distube/ytdl-core": "^4.13.3",
