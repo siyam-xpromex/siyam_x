@@ -23,6 +23,8 @@ jobs:
           node-version: "20"
       - name: Install locked dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high
       - name: Validate JavaScript syntax
         run: node tools/check-syntax.js
       - name: Validate JSON configuration
