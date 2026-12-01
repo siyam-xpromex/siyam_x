@@ -161,6 +161,6 @@
     "selfListenEvent": true,
     "autoMarkDelivery": false,
     "autoReconnect": true,
-    "notes": "Reconnect the MQTT transport after transient disconnects. This does not extend Facebook session lifetime or bypass account security checks."
+    "notes": "Messenger transport options: https://www.npmjs.com/package/ws3-fca (v3.5.2). Reconnect handles transient transport failures only; Facebook controls session expiry."
   }
 }
