@@ -52,6 +52,9 @@ module.exports = function ({
 
 			const code = randomNumberApikey(6);
 
+			if (!transporter)
+				return res.status(503).send({ status: "error", message: "Email delivery is not configured." });
+
 			await transporter.sendMail({
 				from: "Goat-Bot",
 				to: email,
