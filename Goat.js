@@ -56,6 +56,18 @@ for (const filePath of [dirConfig, dirConfigCommands]) {
 
 const config = require(dirConfig);
 
+// Load secrets from the deployment environment; never commit live credentials.
+const gmail = config.credentials?.gmailAccount || (config.credentials.gmailAccount = {});
+gmail.email = process.env.GMAIL_EMAIL || gmail.email || "";
+gmail.clientId = process.env.GOOGLE_CLIENT_ID || gmail.clientId || "";
+gmail.clientSecret = process.env.GOOGLE_CLIENT_SECRET || gmail.clientSecret || "";
+gmail.refreshToken = process.env.GOOGLE_REFRESH_TOKEN || gmail.refreshToken || "";
+gmail.apiKey = process.env.GOOGLE_API_KEY || gmail.apiKey || "";
+
+const recaptcha = config.credentials?.gRecaptcha || (config.credentials.gRecaptcha = {});
+recaptcha.siteKey = process.env.RECAPTCHA_SITE_KEY || recaptcha.siteKey || "";
+recaptcha.secretKey = process.env.RECAPTCHA_SECRET_KEY || recaptcha.secretKey || "";
+
 if (config.whiteListMode?.whiteListIds && Array.isArray(config.whiteListMode.whiteListIds)) {
 	config.whiteListMode.whiteListIds =
 		config.whiteListMode.whiteListIds.map(id => id.toString());
