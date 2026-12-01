@@ -1,18 +1,18 @@
-SIYAM BOT V7 – CUSTOM LICENSE
+SIYAM HASAN BOT – CUSTOM LICENSE
 
-Copyright (c) 2026, SIYAM (siyam-sys)
+Copyright (c) 2026, SIYAM HASAN (siyam-xpromex)
 
-Project: SIYAM BOT V7
-Repository: https://github.com/siyam-sys/botV7
-Project Owner: SIYAM
+Project: SIYAM HASAN BOT
+Repository: https://github.com/siyam-xpromex/siyam_x
+Project Owner: SIYAM HASAN
 Original Author: NTKhang (NTKhang03)
 Original Repository: https://github.com/ntkhang03/Goat-Bot-V2
 
 1. Copyright Notice
 
-Copyright (c) 2026, SIYAM (siyam-sys).
+Copyright (c) 2026, SIYAM HASAN (siyam-xpromex).
 
-All rights reserved for original modifications, custom features, additions, and independently created materials included in SIYAM BOT V7, to the extent permitted by applicable law.
+All rights reserved for original modifications, custom features, additions, and independently created materials included in SIYAM HASAN BOT, to the extent permitted by applicable law.
 
 2. Permission
 
@@ -22,11 +22,11 @@ Permission is granted to view and use this project for personal and educational 
 
 Without prior written permission from SIYAM, you may not:
 
-- Redistribute modified versions of SIYAM's original contributions.
-- Claim SIYAM's original modifications or additions as your own.
-- Remove or alter SIYAM's copyright notices.
-- Use SIYAM's original branding, identity, or project name to misrepresent the source of your work.
-- Sell or commercially redistribute SIYAM's original contributions without authorization.
+- Redistribute modified versions of SIYAM HASAN's original contributions.
+- Claim SIYAM HASAN's original modifications or additions as your own.
+- Remove or alter SIYAM HASAN's copyright notices.
+- Use SIYAM HASAN's original branding, identity, or project name to misrepresent the source of your work.
+- Sell or commercially redistribute SIYAM HASAN's original contributions without authorization.
 
 4. Original Author Credits
 
@@ -55,14 +55,14 @@ SIYAM reserves the right to update the licensing terms for its own original cont
 
 8. Contact & Official Repository
 
-GitHub: https://github.com/siyam-sys
+GitHub: https://github.com/siyam-xpromex
 
 Official Project:
-https://github.com/siyam-sys/botV7
+https://github.com/siyam-xpromex/siyam_x
 
 ---
 
-© 2026 SIYAM | SIYAM BOT V7
+© 2026 SIYAM HASAN | SIYAM HASAN BOT
 
 All rights reserved for original contributions by SIYAM.
 
