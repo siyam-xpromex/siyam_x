@@ -14,7 +14,7 @@ Set `DASHBOARD_SESSION_SECRET` to a cryptographically random value of at least 3
 
 ## Facebook sessions
 
-The bot uses an unofficial personal-account transport. Facebook controls session expiry, checkpoints, device verification, and account restrictions. Reconnect options can recover transient network/MQTT disconnects; they cannot extend or override Facebook-issued session validity. Do not automate checkpoint or security-verification bypasses.
+The bot uses `ws3-fca` 3.5.2, an unofficial personal-account transport. Facebook controls session expiry, checkpoints, device verification, and account restrictions. Reconnect options can recover transient network/MQTT disconnects; they cannot extend or override Facebook-issued session validity. Do not automate checkpoint or security-verification bypasses.
 
 For supported business messaging, migrate to Meta's official Messenger Platform with a Facebook Page, app, permissions, and Page access token. It is not a drop-in replacement for personal-account automation.
 
