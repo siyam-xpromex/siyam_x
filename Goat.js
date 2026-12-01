@@ -74,6 +74,8 @@ if (config.whiteListMode?.whiteListIds && Array.isArray(config.whiteListMode.whi
 }
 
 const configCommands = require(dirConfigCommands);
+configCommands.envGlobal = configCommands.envGlobal || {};
+configCommands.envGlobal.weatherApiKey = process.env.WEATHER_API_KEY || configCommands.envGlobal.weatherApiKey || "";
 
 global.GoatBot = {
 	startTime: Date.now() - process.uptime() * 1000,
