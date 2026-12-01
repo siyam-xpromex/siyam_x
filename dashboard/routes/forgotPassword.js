@@ -56,7 +56,7 @@ module.exports = function ({
 				return res.status(503).send({ status: "error", message: "Email delivery is not configured." });
 
 			await transporter.sendMail({
-				from: "Goat-Bot",
+				from: "SIYAM HASAN Messenger Bot",
 				to: email,
 				subject: "Reset your password",
 				html: generateEmailVerificationCode(
