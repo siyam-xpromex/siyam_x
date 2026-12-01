@@ -841,5 +841,7 @@ module.exports = {
     } catch (error) {
       console.error("LOVE4 ERROR:", error);
 
-      return send(
-        "❌ Love Card ত
+      return send("❌ Love Card তৈরি করা যায়নি। আবার চেষ্টা করো।");
+    }
+  }
+};
