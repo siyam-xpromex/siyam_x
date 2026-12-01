@@ -14,13 +14,13 @@ Original Source: https://github.com/ntkhang03/Goat-Bot-V2
 
 🇧🇩 বাংলা
 
-এই প্রজেক্টটি SIYAM সিয়াম হাসান কর্তৃক কাস্টমাইজ, পরিবর্তন ও রক্ষণাবেক্ষণ করা হয়েছে।
+এই প্রজেক্টটি সিয়াম হাসান কর্তৃক কাস্টমাইজ, পরিবর্তন ও রক্ষণাবেক্ষণ করা হয়েছে।
 
 মূল সোর্স কোডের লেখক NTKhang। তাঁর অবদান ও পরিশ্রমের প্রতি আমরা শ্রদ্ধাশীল।
 
 অনুগ্রহ করে মূল লেখকের ক্রেডিট মুছে ফেলবেন না বা নিজের নামে দাবি করবেন না।
 
-এই প্রজেক্টের পরিবর্তিত সংস্করণ ও নিজস্ব সংযোজনের স্বত্ব SIYAM-এর।
+এই প্রজেক্টের পরিবর্তিত সংস্করণ ও নিজস্ব সংযোজনের স্বত্ব SIYAM HASAN-এর।
 
 ধন্যবাদ আমাদের প্রজেক্ট ব্যবহার করার জন্য।
 
@@ -34,7 +34,7 @@ The original source code was written by NTKhang. We sincerely respect the origin
 
 Please do not remove the original author's credits or claim their work as your own.
 
-The modifications and original additions made by SIYAM belong to SIYAM.
+The modifications and original additions made by SIYAM HASAN belong to SIYAM HASAN.
 
 Thank you for using this project.
 
@@ -42,13 +42,13 @@ Thank you for using this project.
 
 🇻🇳 Vietnamese
 
-Dự án này được tùy chỉnh, chỉnh sửa và bảo trì bởi SIYAM.
+Dự án này được tùy chỉnh, chỉnh sửa và bảo trì bởi SIYAM HASAN.
 
 Mã nguồn gốc được viết bởi NTKhang. Chúng tôi luôn tôn trọng công sức và những đóng góp của tác giả gốc.
 
 Vui lòng không xóa thông tin ghi công của tác giả gốc hoặc nhận công trình của họ là của riêng mình.
 
-Các phần chỉnh sửa và bổ sung do SIYAM thực hiện thuộc về SIYAM.
+Các phần chỉnh sửa và bổ sung do SIYAM HASAN thực hiện thuộc về SIYAM HASAN.
 
 Cảm ơn bạn đã sử dụng dự án này.
 
