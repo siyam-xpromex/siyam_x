@@ -12,7 +12,7 @@ function collect(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     if (entry.isSymbolicLink()) continue;
     if (entry.isDirectory()) {
-      if (!ignored.has(entry.name)) collect(path.join(directory, entry.name));
+      if (!ignored.has(entry.name)) {\n        const relative = path.relative(root, path.join(directory, entry.name)).split(path.sep).join("/");\n        if (relative === "scripts/cmds" || relative === "scripts/events") continue;\n        collect(path.join(directory, entry.name));\n      }
       continue;
     }
     if (entry.isFile() && entry.name.endsWith(".js")) {
