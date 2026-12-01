@@ -12,22 +12,22 @@
 * getStreamFromURL
 * Google Drive: (upload, delete, getFile, etc...)
 * And more...
-  See "utils.js" (https://github.com/siyam-sys/botV7/blob/main/utils.js) for more details.
+  See "utils.js" (https://github.com/siyam-xpromex/siyam_x/blob/main/utils.js) for more details.
 
 <hr>🤧 Prepare
 
-- "Node.js" (https://nodejs.org/en/download/) 16.x
+- "Node.js" (https://nodejs.org/en/download/) 20.x+
 - IDE or Text Editor (VSCode, Sublime Text, Atom, Notepad++, ...)
 - Knowledge of Javascript, Node.js, JSON,...
 - Knowledge of "Facebook Chat API Unofficial" (https://github.com/ntkhang03/fb-chat-api/blob/master/DOCS.md)
 
 ⚠️ Important Note
 
-- Any issues related to 18+, vulgarity, obscenity, pornography, treason, politics, etc., are not allowed in SIYAM BOT V7. Adding custom commands or modifying the code to violate these rules may result in restrictions. Please be cautious with each line of your code.
+- Any issues related to 18+, vulgarity, obscenity, pornography, treason, politics, etc., are not allowed in SIYAM HASAN BOT. Adding custom commands or modifying the code to violate these rules may result in restrictions. Please be cautious with each line of your code.
 
 <hr>💾 Database
 
-Type: You can choose one of the following storage methods, config at "config.json" (https://github.com/siyam-sys/botV7/blob/main/config.json)
+Type: You can choose one of the following storage methods, config at "config.json" (https://github.com/siyam-xpromex/siyam_x/blob/main/config.json)
 
 * "JSON" (https://www.json.org/json-en.html) or "SQLite" (https://www.sqlite.org/) or "MONGODB" (https://www.mongodb.com/docs/manual/core/document/)
 * Basic usages:
@@ -36,7 +36,7 @@ Type: You can choose one of the following storage methods, config at "config.jso
 	<summary>
 		<b><i>Users</i></b>
 	</summary>
-	<i>See more details at <a href="https://github.com/siyam-sys/botV7/blob/main/database/controller/usersData.js">usersData.js</a></i>
+	<i>See more details at <a href="https://github.com/siyam-xpromex/siyam_x/blob/main/database/controller/usersData.js">usersData.js</a></i>
 	<br />
 	<br />// CREATE USER DATA
 const newUserData = await usersData.create(userID, userInfo);
@@ -97,7 +97,7 @@ await usersData.remove(userID);
 	<summary>
 		<b><i>Threads</i></b>
 	</summary>
-	<i>See more details at <a href="https://github.com/siyam-sys/botV7/blob/main/database/controller/threadsData.js">threadsData.js</a></i>
+	<i>See more details at <a href="https://github.com/siyam-xpromex/siyam_x/blob/main/database/controller/threadsData.js">threadsData.js</a></i>
 	<br />
 	<br />// CREATE THREAD DATA
 const newThreadData = await threadsData.create(threadID, threadInfo);
@@ -138,9 +138,9 @@ await threadsData.refreshInfo(threadID, threadInfo);
 
 Start Creating a New Command
 
-* Reference available commands: "Commands" (https://github.com/siyam-sys/botV7/tree/main/scripts/cmds) and "Events" (https://github.com/siyam-sys/botV7/tree/main/scripts/events).
-* Command example: "newcommand.eg.js" (https://github.com/siyam-sys/botV7/blob/main/scripts/cmds/newcommand.eg.js).
-* Event example: "newcommandevent.eg.js" (https://github.com/siyam-sys/botV7/blob/main/scripts/events/newcommandevent.eg.js).
+* Reference available commands: "Commands" (https://github.com/siyam-xpromex/siyam_x/tree/main/scripts/cmds) and "Events" (https://github.com/siyam-xpromex/siyam_x/tree/main/scripts/events).
+* Command example: "newcommand.eg.js" (https://github.com/siyam-xpromex/siyam_x/blob/main/scripts/cmds/newcommand.eg.js).
+* Event example: "newcommandevent.eg.js" (https://github.com/siyam-xpromex/siyam_x/blob/main/scripts/events/newcommandevent.eg.js).
 * In VS Code, you can create a new command using snippets:
   "GoatBotCommandCreate" or "GoatBotEventCreate" (press <kbd>Tab</kbd> to jump to the next placeholder).
 
@@ -148,11 +148,11 @@ Start Creating a New Command
 
 ---
 
-© SIYAM BOT V7
+© SIYAM HASAN BOT
 
 Project Owner & Maintainer: SIYAM
 GitHub: https://github.com/siyam-sys
-Repository: https://github.com/siyam-sys/botV7
+Repository: https://github.com/siyam-xpromex/siyam_x
 
 Original Author: NTKhang
 Original Source: https://github.com/ntkhang03/Goat-Bot-V2
