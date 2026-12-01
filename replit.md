@@ -61,7 +61,7 @@ The application follows a modular architecture with clear separation of concerns
 # External Dependencies
 
 ## Core Dependencies
-- **Node.js Runtime**: Requires Node.js 16.x+ for execution
+- **Node.js Runtime**: Requires Node.js 24.x+ for execution
 - **Facebook Chat API**: Custom unofficial Facebook API (`fb-chat-api`) for Messenger integration
 - **Express.js**: Web server framework for dashboard functionality
 
