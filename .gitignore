@@ -22,3 +22,6 @@ Thumbs.db
 key.txt
 *.key
 owner_media_count.json
+
+# Facebook session and request tokens
+fb_dtsg_data.json
