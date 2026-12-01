@@ -12,7 +12,10 @@ function collect(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     if (entry.isSymbolicLink()) continue;
     if (entry.isDirectory()) {
-      if (!ignored.has(entry.name)) {\n        const relative = path.relative(root, path.join(directory, entry.name)).split(path.sep).join("/");\n        if (relative === "scripts/cmds" || relative === "scripts/events") continue;\n        collect(path.join(directory, entry.name));\n      }
+      if (ignored.has(entry.name)) continue;
+      const relative = path.relative(root, path.join(directory, entry.name)).split(path.sep).join("/");
+      if (relative === "scripts/cmds" || relative === "scripts/events") continue;
+      collect(path.join(directory, entry.name));
       continue;
     }
     if (entry.isFile() && entry.name.endsWith(".js")) {
@@ -31,10 +34,10 @@ for (const file of files) {
   });
   if (result.status !== 0) {
     failed++;
-    process.stderr.write(`\n[SYNTAX ERROR] ${path.relative(root, file)}\n`);
+    process.stderr.write(\`\n[SYNTAX ERROR] \${path.relative(root, file)}\n\`);
     process.stderr.write(result.stderr || result.error?.message || "Unknown syntax error\n");
   }
 }
 
-console.log(`Checked ${files.length} JavaScript files; ${failed} failed.`);
+console.log(\`Checked \${files.length} JavaScript files; \${failed} failed.\`);
 if (failed) process.exitCode = 1;
