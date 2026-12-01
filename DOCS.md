@@ -19,7 +19,7 @@
 - "Node.js" (https://nodejs.org/en/download/) 24.x+
 - IDE or Text Editor (VSCode, Sublime Text, Atom, Notepad++, ...)
 - Knowledge of Javascript, Node.js, JSON,...
-- Knowledge of "Facebook Chat API Unofficial" (https://github.com/ntkhang03/fb-chat-api/blob/master/DOCS.md)
+- Knowledge of "ws3-fca Messenger API" (https://www.npmjs.com/package/ws3-fca)
 
 ⚠️ Important Note
 
@@ -126,14 +126,14 @@ await threadsData.refreshInfo(threadID, threadInfo);
 
 * প্রথমে JavaScript সম্পর্কে ধারণা থাকতে হবে, যেমন variables, functions, loops, arrays, objects, promises, async/await ইত্যাদি। শিখতে পারো "MDN JavaScript" (https://developer.mozilla.org/en-US/docs/Web/JavaScript) থেকে।
 * এরপর Node.js সম্পর্কে জানতে হবে, যেমন require, module.exports ইত্যাদি। বিস্তারিত "Node.js Documentation" (https://nodejs.org/en/docs/)।
-* Facebook Unofficial API সম্পর্কে জানতে হবে, যেমন api.sendMessage, api.changeNickname ইত্যাদি। বিস্তারিত "Facebook Chat API" (https://github.com/ntkhang03/fb-chat-api/blob/master/DOCS.md)।
+* Facebook Unofficial API সম্পর্কে জানতে হবে, যেমন api.sendMessage, api.changeNickname ইত্যাদি। বিস্তারিত "Facebook Chat API" (https://www.npmjs.com/package/ws3-fca)।
 * ফাইলের নাম ".eg.js" দিয়ে শেষ হলে সেটি বটের মধ্যে লোড হবে না। লোড করতে চাইলে ".js" এক্সটেনশন ব্যবহার করতে হবে।
 
 🇬🇧 English
 
 * First, you need knowledge of JavaScript, such as variables, functions, loops, arrays, objects, promises, async/await, etc. Learn more at "MDN JavaScript" (https://developer.mozilla.org/en-US/docs/Web/JavaScript).
 * Next, you need knowledge of Node.js, such as require and module.exports. Learn more at "Node.js Documentation" (https://nodejs.org/en/docs/).
-* You also need knowledge of the unofficial Facebook API, such as api.sendMessage and api.changeNickname. Learn more at "Facebook Chat API" (https://github.com/ntkhang03/fb-chat-api/blob/master/DOCS.md).
+* You also need knowledge of the unofficial Facebook API, such as api.sendMessage and api.changeNickname. Learn more at "Facebook Chat API" (https://www.npmjs.com/package/ws3-fca).
 * If a filename ends with ".eg.js", it will not be loaded into the bot. Change the extension to ".js" to load it.
 
 Start Creating a New Command
