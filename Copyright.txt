@@ -1,10 +1,10 @@
 © Copyright & Credits
 
-Project Owner & Maintainer: SIYAM
+Project Owner & Maintainer: SIYAM HASAN
 
-GitHub: https://github.com/siyam-sys
+GitHub: https://github.com/siyam-xpromex
 
-Official Modified Repository: https://github.com/siyam-sys/botV7
+Official Modified Repository: https://github.com/siyam-xpromex/siyam_x
 
 Original Author: NTKhang
 
@@ -14,7 +14,7 @@ Original Source: https://github.com/ntkhang03/Goat-Bot-V2
 
 🇧🇩 বাংলা
 
-এই প্রজেক্টটি SIYAM কর্তৃক কাস্টমাইজ, পরিবর্তন ও রক্ষণাবেক্ষণ করা হয়েছে।
+এই প্রজেক্টটি SIYAM সিয়াম হাসান কর্তৃক কাস্টমাইজ, পরিবর্তন ও রক্ষণাবেক্ষণ করা হয়েছে।
 
 মূল সোর্স কোডের লেখক NTKhang। তাঁর অবদান ও পরিশ্রমের প্রতি আমরা শ্রদ্ধাশীল।
 
@@ -28,7 +28,7 @@ Original Source: https://github.com/ntkhang03/Goat-Bot-V2
 
 🇬🇧 English
 
-This project is customized, modified, and maintained by SIYAM.
+This project is customized, modified, and maintained by SIYAM HASAN.
 
 The original source code was written by NTKhang. We sincerely respect the original author's work and contributions.
 
@@ -54,4 +54,4 @@ Cảm ơn bạn đã sử dụng dự án này.
 
 ---
 
-© SIYAM | All Rights Reserved for Original Modifications.
+© SIYAM HASAN | All Rights Reserved for Original Modifications.
