@@ -20,7 +20,7 @@ Permission is granted to view and use this project for personal and educational 
 
 3. Restrictions
 
-Without prior written permission from SIYAM, you may not:
+Without prior written permission from SIYAM HASAN, you may not:
 
 - Redistribute modified versions of SIYAM HASAN's original contributions.
 - Claim SIYAM HASAN's original modifications or additions as your own.
@@ -37,7 +37,7 @@ https://github.com/ntkhang03/Goat-Bot-V2
 
 All original code remains subject to its original applicable license and copyright terms.
 
-Nothing in this license transfers ownership of NTKhang's original work to SIYAM.
+Nothing in this license transfers ownership of NTKhang's original work to SIYAM HASAN.
 
 5. Third-Party Components
 
@@ -51,7 +51,7 @@ The project owner shall not be held liable for any damages, account restrictions
 
 7. License Changes
 
-SIYAM reserves the right to update the licensing terms for its own original contributions in future releases, subject to applicable law and existing third-party licenses.
+SIYAM HASAN reserves the right to update the licensing terms for its own original contributions in future releases, subject to applicable law and existing third-party licenses.
 
 8. Contact & Official Repository
 
@@ -64,6 +64,6 @@ https://github.com/siyam-xpromex/siyam_x
 
 © 2026 SIYAM HASAN | SIYAM HASAN BOT
 
-All rights reserved for original contributions by SIYAM.
+All rights reserved for original contributions by SIYAM HASAN.
 
 Original source code credit belongs to NTKhang (NTKhang03).
