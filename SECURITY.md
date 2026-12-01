@@ -1,5 +1,7 @@
 # Security and deployment notes
 
+Use the Node.js 24 LTS runtime for deployments. Node.js 20 is end-of-life; the Docker and Replit configurations target Node.js 24.
+
 ## Secrets
 
 Do not commit Facebook session cookies, appstate files, Facebook request tokens, Google OAuth credentials, reCAPTCHA secrets, email credentials, or API keys. Keep them in deployment environment variables or a local `.env` file (which is ignored by Git). Start from `.env.example`.
