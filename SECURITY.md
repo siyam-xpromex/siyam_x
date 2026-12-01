@@ -18,6 +18,10 @@ The bot uses `ws3-fca` 3.5.2, an unofficial personal-account transport. Facebook
 
 For supported business messaging, migrate to Meta's official Messenger Platform with a Facebook Page, app, permissions, and Page access token. It is not a drop-in replacement for personal-account automation.
 
+## HTTP compatibility
+
+Legacy modules that call `require("request")` are backed by the maintained `@cypress/request` 4.x compatibility fork, so the existing command/event source files do not need API changes.
+
 ## Updates
 
 The legacy updater executed remote JavaScript and downloaded files from an archived upstream repository. Those entry points are disabled. Review changes in GitHub pull requests before deploying.
