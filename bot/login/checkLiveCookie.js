@@ -2,52 +2,65 @@
 const axios = require("axios");
 
 /**
- * Checks connectivity to Facebook without treating every network error
- * as proof that the account session is invalid.
+ * Check whether a Facebook cookie still represents an authenticated session.
+ * Network failures are retried and are never treated as proof that the
+ * Facebook session itself has expired.
  *
- * Returns:
- *   true  = request reached a response that indicates a session
- *   false = session appears invalid
- *   null  = unable to determine due to network/server error
+ * @param {string} cookie Cookie string
+ * @param {string} userAgent Browser user agent
+ * @returns {Promise<boolean>} Whether the session is authenticated
  */
 module.exports = async function (cookie, userAgent) {
-	if (!cookie || typeof cookie !== "string")
-		return false;
+	const headers = {
+		cookie,
+		"user-agent": userAgent || "Mozilla/5.0 (Linux; Android 12; M2102J20SG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile Safari/537.36",
+		"accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8",
+		"accept-language": "en-US,en;q=0.9",
+		"upgrade-insecure-requests": "1"
+	};
 
-	try {
-		const response = await axios({
-			url: "https://mbasic.facebook.com/settings",
-			method: "GET",
-			headers: {
-				cookie,
-				"user-agent": userAgent || "Mozilla/5.0",
-				accept: "text/html,application/xhtml+xml",
-			},
-			timeout: 15000,
-			maxRedirects: 5,
-			validateStatus: () => true
-		});
+	for (let attempt = 0; attempt < 3; attempt++) {
+		try {
+			const response = await axios({
+				url: "https://mbasic.facebook.com/settings",
+				method: "GET",
+				headers,
+				timeout: 12000,
+				maxRedirects: 5,
+				validateStatus: status => status >= 200 && status < 500
+			});
 
-		if (response.status >= 500 || response.status === 429)
-			return null;
+			const html = typeof response.data === "string" ? response.data : "";
+			const finalUrl = response.request?.res?.responseUrl || "";
+			const redirectedToLogin = /\/login(?:\.php|\/|\?|$)/i.test(finalUrl);
+			const hasAuthenticatedMarker =
+				html.includes("/privacy/xcs/action/logging/") ||
+				html.includes("/notifications.php?") ||
+				html.includes('href="/login/save-password-interstitial');
 
-		const html = typeof response.data === "string" ? response.data : "";
+			if (response.status >= 500 || response.status === 429) {
+				if (attempt < 2) {
+					await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
+					continue;
+				}
+				return false;
+			}
 
-		if (
-			html.includes("/login/") ||
-			html.includes("checkpoint") ||
-			response.status === 401 ||
-			response.status === 403
-		)
-			return false;
+			if (redirectedToLogin)
+				return false;
 
-		if (response.status >= 200 && response.status < 400)
-			return true;
+			return hasAuthenticatedMarker;
+		}
+		catch (error) {
+			const transient = !error.response || error.code === "ECONNABORTED" ||
+				["ECONNRESET", "ETIMEDOUT", "EAI_AGAIN", "ENOTFOUND", "EHOSTUNREACH"].includes(error.code);
 
-		return null;
+			if (!transient || attempt === 2)
+				return false;
+
+			await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
+		}
 	}
-	catch (error) {
-		// Network failures are not evidence of an expired session.
-		return null;
-	}
+
+	return false;
 };

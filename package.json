@@ -56,7 +56,7 @@
     "tinyurl": "^1.1.7",
     "totp-generator": "^0.0.13",
     "websocket-stream": "^5.5.2",
-    "ws3-fca": "^1.0.0"
+    "@bruxa/stfca": "1.2.31"
   },
   "author": "SIYAM HASAN",
   "license": "MIT"
