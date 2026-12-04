@@ -4,7 +4,7 @@
  * Official source: https://github.com/ntkhang03/Goat-Bot-V2
  */
 
-process.on("unhandledRejection", error => console.error("[UNHANDLED REJECTION]", error));
+require("./logger/diagnostics.js")();
 
 const axios = require("axios");
 const fs = require("fs-extra");
